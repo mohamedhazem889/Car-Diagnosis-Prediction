@@ -1,0 +1,104 @@
+{
+  "P0301": {
+    "title": "Cylinder 1 Misfire Detected",
+    "symptoms": ["rough idle", "engine shaking", "loss of power", "check engine light flashing"],
+    "causes": ["worn spark plug", "faulty ignition coil", "fuel injector issue", "low compression in cylinder 1"],
+    "repairs": ["replace spark plug", "replace ignition coil", "inspect fuel injector", "compression test"]
+  },
+  "P0300": {
+    "title": "Random/Multiple Cylinder Misfire Detected",
+    "symptoms": ["engine shaking at idle", "hesitation under acceleration", "rough running"],
+    "causes": ["worn spark plugs across multiple cylinders", "vacuum leak", "fuel delivery problem", "weak ignition coils"],
+    "repairs": ["replace spark plugs", "check vacuum lines", "inspect fuel pressure", "test ignition coils"]
+  },
+  "P0560": {
+    "title": "System Voltage Malfunction",
+    "symptoms": ["dim headlights", "dashboard warning lights", "difficulty starting", "battery light on"],
+    "causes": ["weak or failing battery", "loose battery terminal", "faulty alternator", "corroded ground connection"],
+    "repairs": ["test and replace battery", "clean/tighten terminals", "test alternator output", "inspect ground straps"]
+  },
+  "P0621": {
+    "title": "Generator Lamp 'L' Control Circuit Malfunction",
+    "symptoms": ["battery warning light stays on", "intermittent electrical issues"],
+    "causes": ["faulty alternator wiring", "bad ECU connection to charging system"],
+    "repairs": ["inspect alternator wiring harness", "scan and clear ECU faults after repair"]
+  },
+  "P0521": {
+    "title": "Engine Oil Pressure Sensor/Switch Range/Performance",
+    "symptoms": ["oil pressure warning light", "gauge reads abnormally high or low"],
+    "causes": ["faulty oil pressure sensor", "wiring issue", "actual low oil pressure (pump or oil level)"],
+    "repairs": ["check oil level first", "test oil pressure sensor", "replace sensor if faulty", "inspect oil pump if pressure is genuinely low"]
+  },
+  "P0522": {
+    "title": "Engine Oil Pressure Sensor/Switch Low Voltage",
+    "symptoms": ["oil pressure gauge reads low or erratic", "warning light"],
+    "causes": ["failing oil pressure sensor", "damaged wiring/connector"],
+    "repairs": ["inspect wiring to sensor", "replace oil pressure sensor"]
+  },
+  "C0035": {
+    "title": "Left Front Wheel Speed Sensor Circuit",
+    "symptoms": ["ABS warning light", "traction control light", "brakes feel inconsistent"],
+    "causes": ["damaged wheel speed sensor", "broken sensor wiring", "dirty/damaged sensor ring"],
+    "repairs": ["inspect and clean sensor ring", "replace wheel speed sensor", "repair wiring harness"]
+  },
+  "C0040": {
+    "title": "Right Front Wheel Speed Sensor Circuit",
+    "symptoms": ["ABS light on", "uneven braking feel"],
+    "causes": ["faulty wheel speed sensor", "wiring damage"],
+    "repairs": ["replace wheel speed sensor", "inspect wiring"]
+  },
+  "C0710": {
+    "title": "Steering Position Malfunction",
+    "symptoms": ["heavy or stiff steering", "power steering warning light", "whining noise when turning"],
+    "causes": ["low power steering fluid", "failing power steering pump", "steering position sensor fault"],
+    "repairs": ["check and top up fluid", "inspect for leaks", "test power steering pump", "replace steering position sensor"]
+  },
+  "P0562": {
+    "title": "System Voltage Low",
+    "symptoms": ["dimming lights", "accessories behaving erratically", "warning chimes"],
+    "causes": ["worn serpentine belt slipping on alternator pulley", "weak battery", "failing alternator"],
+    "repairs": ["inspect serpentine belt tension and wear", "test alternator output", "test battery"]
+  },
+  "CATEGORY::battery": {
+    "title": "Battery / Charging System Fault",
+    "symptoms": ["slow or no engine crank", "dashboard battery warning light", "dimming lights at idle", "voltage below 11.5V"],
+    "causes": ["aging or weak battery", "loose/corroded terminals", "failing alternator", "parasitic electrical drain"],
+    "repairs": ["load-test the battery", "clean and tighten terminal connections", "test alternator charging output", "check for parasitic draws if battery drains overnight"]
+  },
+  "CATEGORY::brakes": {
+    "title": "Braking System Fault",
+    "symptoms": ["ABS warning light", "soft or low brake pedal", "grinding/squealing noise", "vehicle pulls to one side when braking"],
+    "causes": ["worn brake pads", "low brake fluid or air in lines", "faulty wheel speed sensor", "failing ABS module"],
+    "repairs": ["inspect brake pad thickness", "bleed brake lines if pedal is soft", "test wheel speed sensors", "have ABS module scanned"]
+  },
+  "CATEGORY::ignition": {
+    "title": "Ignition / Misfire Fault",
+    "symptoms": ["rough idle", "engine shaking", "check engine light flashing", "loss of power on acceleration"],
+    "causes": ["worn spark plugs", "failing ignition coil(s)", "fuel injector problem", "low compression"],
+    "repairs": ["replace spark plugs", "test/replace ignition coils", "inspect fuel injectors", "run a compression test"]
+  },
+  "CATEGORY::oil": {
+    "title": "Oil Pressure / Lubrication Fault",
+    "symptoms": ["oil pressure warning light", "knocking noise from engine", "oil temperature running high"],
+    "causes": ["low oil level", "failing oil pump", "faulty oil pressure sensor", "clogged oil filter"],
+    "repairs": ["check oil level and top up", "replace oil and filter", "test oil pressure sensor", "inspect oil pump if pressure stays low after oil change"]
+  },
+  "CATEGORY::power_steering": {
+    "title": "Power Steering Fault",
+    "symptoms": ["heavy steering at low speed", "whining noise when turning", "power steering warning light"],
+    "causes": ["low power steering fluid / leak", "failing power steering pump", "faulty steering position sensor", "high steering load reading"],
+    "repairs": ["check fluid level and inspect for leaks", "test power steering pump pressure", "inspect steering position sensor", "have hydraulic lines pressure-tested"]
+  },
+  "CATEGORY::serpentine_belt": {
+    "title": "Serpentine Belt / Charging Fault",
+    "symptoms": ["squealing noise from engine bay", "battery warning light", "AC or power steering intermittently weak", "low alternator output"],
+    "causes": ["worn or loose serpentine belt", "failing tensioner pulley", "alternator not charging properly"],
+    "repairs": ["inspect belt for cracking/glazing", "check belt tension and tensioner pulley", "test alternator charging rate"]
+  },
+  "CATEGORY::normal": {
+    "title": "No Fault Detected",
+    "symptoms": ["vehicle operating within normal parameters"],
+    "causes": [],
+    "repairs": ["no action needed — continue routine maintenance"]
+  }
+}

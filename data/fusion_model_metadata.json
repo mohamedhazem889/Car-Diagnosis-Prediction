@@ -1,0 +1,126 @@
+{
+  "n_classes": 7,
+  "label_names": [
+    "battery",
+    "brakes",
+    "ignition",
+    "normal",
+    "oil",
+    "power_steering",
+    "serpentine_belt"
+  ],
+  "audio": {
+    "input_channels": 3,
+    "embedding_dim": 512,
+    "backbone": "efficientnet_b0",
+    "pretrained": true,
+    "cbam_channels": 1280,
+    "cbam_reduction": 16
+  },
+  "obd": {
+    "input_dim": 18,
+    "hidden_dim": 64,
+    "output_dim": 128,
+    "has_gru": true,
+    "architecture": "FC->GRU->LN->FC"
+  },
+  "fusion": {
+    "audio_dim": 512,
+    "obd_dim": 128,
+    "total_dim": 640,
+    "hidden_dim": 256,
+    "gate_dim": 512,
+    "has_cross_attention": true
+  },
+  "audio_preprocessing": {
+    "sample_rate": 16000,
+    "max_duration": 3,
+    "max_length": 48000,
+    "n_mels": 128,
+    "n_fft": 1024,
+    "hop_length": 256,
+    "amplitude_to_db": true,
+    "min_max_normalize": true,
+    "repeat_channels": 3
+  },
+  "training": {
+    "loss": "focal_loss",
+    "activation": "sigmoid",
+    "scaler": "standard_scaler",
+    "temperature_calibration": true,
+    "tta_steps": 5
+  },
+  "scaler": {
+    "note": "StandardScaler parameters - must be fitted on training data",
+    "features": [
+      "rpm",
+      "engine_temp",
+      "battery_volt",
+      "oil_pressure",
+      "speed",
+      "throttle",
+      "misfire_count",
+      "alternator_out",
+      "brake_pressure",
+      "wheel_speed_diff",
+      "steering_load",
+      "ac_comp_load",
+      "oil_temp",
+      "engine_load",
+      "spark_timing",
+      "charging_rate",
+      "hydraulic_pres",
+      "abs_status"
+    ],
+    "mean": [
+      800.0,
+      90.0,
+      12.6,
+      35.0,
+      60.0,
+      15.0,
+      2.0,
+      14.0,
+      50.0,
+      5.0,
+      20.0,
+      30.0,
+      95.0,
+      50.0,
+      15.0,
+      1.0,
+      50.0,
+      0.3
+    ],
+    "scale": [
+      400.0,
+      20.0,
+      1.5,
+      15.0,
+      40.0,
+      15.0,
+      5.0,
+      2.0,
+      30.0,
+      10.0,
+      20.0,
+      20.0,
+      20.0,
+      25.0,
+      10.0,
+      0.5,
+      25.0,
+      0.5
+    ]
+  },
+  "temperature": 1.5,
+  "class_thresholds": {
+    "battery": 0.5,
+    "brakes": 0.5,
+    "ignition": 0.5,
+    "normal": 0.5,
+    "oil": 0.5,
+    "power_steering": 0.7,
+    "serpentine_belt": 0.5
+  }
+}

@@ -1,0 +1,16 @@
+streamlit>=1.36
+streamlit-mic-recorder>=0.0.8
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+openai>=1.30
+python-dotenv>=1.0.0
+torch>=2.2
+torchvision>=0.17
+torchaudio>=2.2
+numpy>=1.26
+scipy>=1.10
+soundfile>=0.12
+beautifulsoup4>=4.12
+requests>=2.31
+fpdf2>=2.8
